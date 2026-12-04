@@ -29,6 +29,8 @@
 //! - [`filters_builtin`]: Built-in PLRM §3.13.3 decoding filters (`/ASCIIHexDecode`,
 //!   `/ASCII85Decode`, `/RunLengthDecode`, `/SubFileDecode`) and Type 1 `eexec`
 //!   decryption.
+//! - [`stream`]: Arena-indexed generation-checked [`stream::StreamTable`] and
+//!   unified stream/filter facade.
 
 #![forbid(unsafe_code)]
 #![deny(missing_docs)]
@@ -36,4 +38,5 @@
 pub mod container;
 pub mod dsc;
 pub mod filters_builtin;
+pub mod stream;
 pub mod stream_cursor;
