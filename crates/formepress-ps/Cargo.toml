@@ -24,5 +24,10 @@ readme.workspace = true
 categories.workspace = true
 keywords.workspace = true
 
+[dependencies]
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+hayro-ccitt = "0.4"
+weezl = "0.1"
+
 [lints]
 workspace = true
