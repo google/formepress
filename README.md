@@ -31,8 +31,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines and Contribut
 
 To report a security issue, see [SECURITY.md](SECURITY.md).
 
-Eligibility for the [Google Open Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security) is determined by the [Google Open Source Software Vulnerability Reward Program Rules](https://bughunters.google.com/about/rules/open-source/google-open-source-software-vulnerability-reward-program-rules).
-
 ## License
 
 Licensed under the [Apache License, Version 2.0](LICENSE).
@@ -40,3 +38,5 @@ Licensed under the [Apache License, Version 2.0](LICENSE).
 ## Disclaimer
 
 This is not an officially supported Google product.
+
+Eligibility for the [Google Open Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security) is determined by the [Google Open Source Software Vulnerability Reward Program Rules](https://bughunters.google.com/about/rules/open-source/google-open-source-software-vulnerability-reward-program-rules).
