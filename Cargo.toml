@@ -25,6 +25,7 @@ edition = "2024"
 rust-version = "1.88"
 license = "Apache-2.0"
 repository = "https://github.com/google/formepress"
+readme = "README.md"
 categories = ["parsing", "rendering", "text-processing"]
 keywords = ["postscript", "pdf", "eps", "dsc", "pdl"]
 
