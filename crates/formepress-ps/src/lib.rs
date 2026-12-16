@@ -31,6 +31,8 @@
 //!   decryption.
 //! - [`stream`]: Arena-indexed generation-checked [`stream::StreamTable`] and
 //!   unified stream/filter facade.
+//! - [`filters_compress`]: Pure-Rust `/FlateDecode`, `/LZWDecode`,
+//!   `/CCITTFaxDecode`, `/DCTDecode`, and TIFF/PNG `/Predictor` filters.
 
 #![forbid(unsafe_code)]
 #![deny(missing_docs)]
@@ -38,5 +40,6 @@
 pub mod container;
 pub mod dsc;
 pub mod filters_builtin;
+pub mod filters_compress;
 pub mod stream;
 pub mod stream_cursor;
