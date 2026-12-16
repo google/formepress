@@ -26,10 +26,14 @@
 //! - [`stream_cursor`]: Provides the single-byte-accurate [`stream_cursor::ByteSource`]
 //!   cursor trait and step-wise [`stream_cursor::FilterStream`] wrapper without
 //!   lookahead past token or end-of-data boundaries.
+//! - [`filters_builtin`]: Built-in PLRM §3.13.3 decoding filters (`/ASCIIHexDecode`,
+//!   `/ASCII85Decode`, `/RunLengthDecode`, `/SubFileDecode`) and Type 1 `eexec`
+//!   decryption.
 
 #![forbid(unsafe_code)]
 #![deny(missing_docs)]
 
 pub mod container;
 pub mod dsc;
+pub mod filters_builtin;
 pub mod stream_cursor;
